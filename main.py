@@ -21,7 +21,8 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import cross_val_predict
 from sklearn.metrics import roc_auc_score, classification_report
 from rdkit import Chem
-from rdkit.Chem import AllChem, RDLogger
+from rdkit import RDLogger
+from rdkit.Chem import AllChem
 from anthropic import Anthropic
 from dotenv import load_dotenv
 
